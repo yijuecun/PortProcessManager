@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" width="110" alt="logo">
+<img src="https://cdn.jsdelivr.net/gh/yijuecun/PortProcessManager@main/assets/icon.png" width="110" alt="logo">
 
 # 进程端口管家 · Port Process Manager
 
@@ -59,14 +59,14 @@
 
 输入 `3306`，直接找到占用该端口的 `mysqld.exe`，同时列出它监听的多个端口：
 
-![按端口查询](assets/preview-port.png)
+![按端口查询](https://cdn.jsdelivr.net/gh/yijuecun/PortProcessManager@main/assets/preview-port.png)
 
 ### 按程序名查询
 
 输入 `node`，会把进程名、安装路径、**命令行**、窗口标题里命中的进程全部列出来——
 所以 `java`、`python`、`node` 这类"命令行启动"的程序也能查到：
 
-![按程序名查询](assets/preview-list.png)
+![按程序名查询](https://cdn.jsdelivr.net/gh/yijuecun/PortProcessManager@main/assets/preview-list.png)
 
 ---
 
@@ -76,6 +76,8 @@
 
 1. 到 [Releases](https://github.com/yijuecun/PortProcessManager/releases) 下载 `进程端口管家.exe`
 2. 双击运行，无需安装、无需 Python
+
+> Releases 里暂时还没有 exe 的话，用方式三从源码运行，或用方式四一键打包（约 1 分钟）。
 
 ### 方式二：安装到本机
 
